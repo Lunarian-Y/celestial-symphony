@@ -1,8 +1,8 @@
-import unreal as u, json
+import unreal as u, json, os
 from pathlib import Path
 R=Path(__file__).parent
 L=u.get_editor_subsystem(u.LevelEditorSubsystem)
-assert L.load_level('/Game/Maps/L_Astral')
+if not L.load_level('/Game/Maps/L_Astral'):raise RuntimeError('Cannot reopen L_Astral')
 a=u.get_editor_subsystem(u.EditorActorSubsystem).get_all_level_actors()
 def get(o,k):return o.get_editor_property(k)
 c=get(u.get_editor_subsystem(u.UnrealEditorSubsystem).get_editor_world().get_world_settings(),'default_game_mode')
@@ -16,5 +16,5 @@ for x in a:
   data['paths'][x.get_actor_label()]=m.static_mesh.get_path_name()
   data[x.get_actor_label()]=[str(x.get_actor_location()),str(x.get_actor_rotation()),str(m.get_collision_profile_name()),[v.get_name() for v in m.get_materials()]]
  if isinstance(x,u.PlayerStart):data['player']=str(x.get_actor_location())
-(R/'Review/readback.json').write_text(json.dumps(data,indent=2))
+(R/os.getenv('ASTRAL_READOUT','Review/readback.json')).write_text(json.dumps(data,indent=2))
 u.log('ASTRAL_READ_OK '+str(len(data)))

@@ -1,4 +1,5 @@
 import bpy,os,sys,json,random
+from functools import lru_cache
 from mathutils import Vector as V
 from pathlib import Path
 R=Path(__file__).parent
@@ -13,12 +14,21 @@ sc.render.resolution_x=1920;sc.render.resolution_y=1080
 Z=V((0,0,1));X=V((1,0,0));Y=V((0,1,0))
 def D(a):return V((cos(a),sin(a),0))
 def B(p):return (p[0],-p[1],p[2])
-def ring(p,r,n=64):return [V(p)+r*D(tau*i/n) for i in range(n)]
+@lru_cache(maxsize=64)
+def unit_circle_pairs(n):
+ return tuple((cos(tau*i/n),sin(tau*i/n)) for i in range(n))
+@lru_cache(maxsize=64)
+def radial_axes(n):
+ return tuple(V((x,y,0)) for x,y in unit_circle_pairs(n))
+def ring(p,r,n=64):
+ center=V(p)
+ return [center+r*axis for axis in radial_axes(n)]
 def circle(p,r,n=64):return ring(p,r,n)+[V(p)+X*r]
 def frame(p,a=0):
- global O,A
+ global O,A,frame_x,frame_y
  O=V(p);A=a
-def W(p):return O+D(A)*p[0]+D(A+pi/2)*p[1]+Z*p[2]
+ frame_x,frame_y=D(a),D(a+pi/2)
+def W(p):return O+frame_x*p[0]+frame_y*p[1]+Z*p[2]
 frame((0,0,0))
 def start(name):
  global verts,faces,mats,ids,obj
@@ -40,10 +50,11 @@ def skin(m,rows,cap=True):
 def lathe(m,p,profile,n=16):
  skin(m,[ring(V(p)+z*Z,r,n) for z,r in profile])
 def box(m,p,l,w,h,a=0,be=0):
+ center,x_axis,y_axis=V(p),D(a),D(a+pi/2)
  def row(z,t):
   x=l/2-t;y=w/2-t;c=min(x*.35,y*.35,be*.6)
   pts=[(-x,-y),(x,-y),(x,y),(-x,y)] if not be else [(-x+c,-y),(x-c,-y),(x,-y+c),(x,y-c),(x-c,y),(-x+c,y),(-x,y-c),(-x,-y+c)]
-  return [V(p)+D(a)*i+D(a+pi/2)*j+Z*z for i,j in pts]
+  return [center+x_axis*i+y_axis*j+Z*z for i,j in pts]
  skin(m,[row(-h/2,be),row(-h/2+be,0),row(h/2-be,0),row(h/2,be)] if be else [row(-h/2,0),row(h/2,0)])
 def tube(m,points,r,n=6,flat=1):
  P=list(map(V,points));rows=[];prev=None
@@ -52,7 +63,8 @@ def tube(m,points,r,n=6,flat=1):
   if prev is None:prev=Z if abs(t.z)<.94 else X
   v=t.cross(prev).normalized();prev=v.cross(t).normalized()
   s=r if isinstance(r,(float,int)) else r[i]
-  rows.append([p+s*(flat*prev*cos(a*tau/n)+v*sin(a*tau/n)) for a in range(n)])
+  normal=flat*prev
+  rows.append([p+s*(normal*x+v*y) for x,y in unit_circle_pairs(n)])
  if (P[0]-P[-1]).length<.0002:
   l=len(rows)-1
   mesh(m,[p for row in rows[:-1] for p in row],[(i*n+j,i*n+(j+1)%n,((i+1)%l)*n+(j+1)%n,((i+1)%l)*n+j) for i in range(l) for j in range(n)])
@@ -83,7 +95,7 @@ def end():
  cnt=np.empty(len(me.polygons),dtype=np.int32);me.polygons.foreach_get('loop_total',cnt)
  axis=np.repeat(np.argmax(abs(ns.reshape(-1,3)),axis=1),cnt)
  xy=np.stack([co[ix,(axis+1)%3],co[ix,(axis+2)%3]],axis=1)
- uv.data.foreach_set('uv',(xy*.125%256 if False else xy*.125).astype('f').ravel())
+ uv.data.foreach_set('uv',(xy*.125).ravel())
  export.append(dict(name=ob.name,slots=list(mats),tri=len(me.loops)-2*len(me.polygons),size=list(ob.dimensions)))
  print('mesh',export[-1],flush=True)
  return ob

@@ -1,0 +1,92 @@
+{
+  "delivery_dir": "C:\\Users\\尹思源\\UE5 real-time running 3D scene\\scenes\\celestial-symphony",
+  "passed": true,
+  "scope": "file checks only, runtime and source reopen require separate tests",
+  "runtime_sha256": {
+    "Windows/Astral/Content/Paks/Astral-Windows.pak": "075f2bc982e6dd1b5dc04208127401835156826b278cadcef5825876e8971442",
+    "Windows/Astral.exe": "165641c11bb99e74310b8f2ed49b548b16993b366136fb5e5293c483b313c99a",
+    "Windows/Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll": "21c06ca4106126b5f828fd083c9daaef3be6d604277d603f023eb08dc9f21c50",
+    "Windows/Engine/Binaries/ThirdParty/MsQuic/v220/win64/msquic.dll": "c86f0b6fcb2abc95050c2c9e3dee8c4b13f57e997fd20a83820291a78fbb596f",
+    "Windows/Engine/Binaries/ThirdParty/NVIDIA/NVaftermath/Win64/GFSDK_Aftermath_Lib.x64.dll": "8169da87952defae0bc8f14123c82a8253653a8479a4e412267b0c46fa02a5e2",
+    "Windows/Engine/Binaries/ThirdParty/Ogg/Win64/VS2015/libogg_64.dll": "e3f5505c09a086363e29380fcf8fe54926ce02720da8ec77ac7eda686709c25a",
+    "Windows/Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbis_64.dll": "072e933401bed8c54fba8739b527588463cfa4e164736cdb887bf91a7f12b556",
+    "Windows/Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbisfile_64.dll": "6f89b116854a4a6dc3d8b83c92a6e9fe40913d88c7d93a6b42a0ffb47c1d08df",
+    "Windows/Engine/Binaries/ThirdParty/Windows/XAudio2_9/x64/xaudio2_9redist.dll": "a67ee803805fd98b21178c1d5fd633f237eb19f5a070b3bfe272688e8d2a3fc9",
+    "Windows/Engine/Binaries/Win64/D3D12/x64/D3D12Core.dll": "a423f607cae171e4bf5200e49312be5e06173022a561f9f036c0fb5f251dd656",
+    "Windows/Engine/Binaries/Win64/D3D12/x64/d3d12SDKLayers.dll": "95053b742bd6766108be61dc6a7f7bfa74736f7881bfe84e02c208ee047a6146",
+    "Windows/Engine/Binaries/Win64/DML/x64/DirectML.dll": "aee8377f606be86f4e1bbf1637287ec13559654160686fe9995424c54be2dee7",
+    "Windows/Engine/Binaries/Win64/tbb12.dll": "46f55da94b4d9dd31427929e672ae042297ca2fffd15d6ce7ba7d7c7d1b4950c",
+    "Windows/Engine/Binaries/Win64/tbbmalloc.dll": "4b33425ec349e1caba8c36b24a144415d1dec6ef994c68136f5f365e316b0432",
+    "Windows/Engine/Binaries/Win64/UnrealGame-Win64-Shipping.exe": "a76e6e87ba811c2dbb5129e7812bd118f153f42b0baf8f34b30168c913f09fdc",
+    "Windows/Engine/Config/StagedBuild_Astral.ini": "f1945cd6c19e56b3c1c78943ef5ec18116907a4ca1efc40a57d48ab1db7adfc5",
+    "Windows/Engine/Content/Renderer/TessellationTable.bin": "edc4f3b628a139c5e185bbaeca661c95c1f427368d3b92892c5cff36c56dd941",
+    "Windows/Engine/Content/Slate/Cursor/invisible.cur": "fef3980fa567e9c45d5d8dcaa432a2c1a3f3bb17fe67d7ab198164f56c142aa1",
+    "Windows/Engine/Content/SlateDebug/Fonts/LastResort.tps": "0f775fa99d05e21d43d2d06d55982b23dcdccdb512a9a5a07aff674f212c41b8",
+    "Windows/Engine/Content/SlateDebug/Fonts/LastResort.ttf": "fff0f8de0b868b964950fe97c9b60f893e9bc85a4f90b3629c5693db058b97b9",
+    "Windows/Engine/Plugins/NNE/NNERuntimeORT/Binaries/ThirdParty/Onnxruntime/Win64/onnxruntime.dll": "797c74460421729ae0666e17edac61d78ebd8731cdca141b9fda0a6ad7e4688b",
+    "Windows/Manifest_DebugFiles_Win64.txt": "64958bebbda8d0a7b3aefb110228962698b4c03afc0465cbe7bcf9dd7dbc7315",
+    "Windows/Manifest_NonUFSFiles_Win64.txt": "b71b7293ac7b7835d77fa958a407bc4dad7b060e3ba01edb7ef832d6ef7af73c",
+    "Windows/Manifest_UFSFiles_Win64.txt": "29353990674cf8eea5dd5518bffe38217d556df020edf8a0ae02279d8fc4d8ed",
+    "Windows/NOTICES.txt": "ba49ae5586f817b36a2772269f71f899cb1f54b5f2720fad951319edd5e140b8"
+  },
+  "windows_package_mb": 760.16,
+  "primary_exe": "C:\\Users\\尹思源\\UE5 real-time running 3D scene\\scenes\\celestial-symphony\\Windows\\Astral.exe",
+  "primary_exe_sha256": "165641c11bb99e74310b8f2ed49b548b16993b366136fb5e5293c483b313c99a",
+  "checks": [
+    {
+      "check": "windows_exe_present",
+      "ok": true,
+      "detail": "C:\\Users\\尹思源\\UE5 real-time running 3D scene\\scenes\\celestial-symphony\\Windows\\Astral.exe"
+    },
+    {
+      "check": "game_binary",
+      "ok": true,
+      "detail": "UnrealGame-Win64-Shipping.exe"
+    },
+    {
+      "check": "pak_files_present",
+      "ok": true,
+      "detail": "1 .pak file(s) in Content/Paks"
+    },
+    {
+      "check": "runtime_engine_deps_present",
+      "ok": true,
+      "detail": "C:\\Users\\尹思源\\UE5 real-time running 3D scene\\scenes\\celestial-symphony\\Windows\\Engine"
+    },
+    {
+      "check": "runtime_hashes_match",
+      "ok": true,
+      "detail": "Match"
+    },
+    {
+      "check": "unreal_source_project",
+      "ok": true,
+      "detail": "C:\\Users\\尹思源\\UE5 real-time running 3D scene\\scenes\\celestial-symphony\\Source\\Unreal\\Astral.uproject"
+    },
+    {
+      "check": "blender_source_files",
+      "ok": true,
+      "detail": "1 .blend file(s), plain, gzip or zstd"
+    },
+    {
+      "check": "asset_manifest",
+      "ok": true,
+      "detail": "C:\\Users\\尹思源\\UE5 real-time running 3D scene\\scenes\\celestial-symphony\\ASSET_MANIFEST.json"
+    },
+    {
+      "check": "progress_checkpoint",
+      "ok": true,
+      "detail": "C:\\Users\\尹思源\\UE5 real-time running 3D scene\\scenes\\celestial-symphony\\PROGRESS.md"
+    },
+    {
+      "check": "review_screenshots",
+      "ok": true,
+      "detail": "23 PNG(s)"
+    },
+    {
+      "check": "readme_present",
+      "ok": true,
+      "detail": "C:\\Users\\尹思源\\UE5 real-time running 3D scene\\scenes\\celestial-symphony\\README.md"
+    }
+  ]
+}
