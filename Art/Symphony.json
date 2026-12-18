@@ -1,0 +1,800 @@
+[
+  {
+    "name": "SM_Cosmos",
+    "slots": [
+      "Sky"
+    ],
+    "tri": 7836,
+    "size": [
+      3400.0,
+      3400.0,
+      3398.253173828125
+    ]
+  },
+  {
+    "name": "SM_Staff",
+    "slots": [
+      "Ray",
+      "Light",
+      "Veil",
+      "Moon"
+    ],
+    "tri": 147250,
+    "size": [
+      109.18938446044922,
+      158.3515625,
+      10.321967124938965
+    ]
+  },
+  {
+    "name": "SM_Garden1",
+    "slots": [
+      "Blue",
+      "Stone",
+      "Gold",
+      "Ice",
+      "Tile",
+      "Pearl",
+      "Light",
+      "Satin",
+      "Lumen"
+    ],
+    "tri": 42680,
+    "size": [
+      9.711590766906738,
+      9.239200592041016,
+      10.960338592529297
+    ]
+  },
+  {
+    "name": "SM_Flora1",
+    "slots": [
+      "Leaf",
+      "Jade",
+      "Fir",
+      "Petal",
+      "Gold",
+      "Satin",
+      "Light",
+      "Orchid",
+      "Pink",
+      "Bell"
+    ],
+    "tri": 46046,
+    "size": [
+      8.263216018676758,
+      10.405019760131836,
+      6.448050498962402
+    ]
+  },
+  {
+    "name": "SM_Garden2",
+    "slots": [
+      "Blue",
+      "Stone",
+      "Gold",
+      "Ice",
+      "Tile",
+      "Pearl",
+      "Light",
+      "Satin",
+      "Lumen"
+    ],
+    "tri": 37556,
+    "size": [
+      8.616146087646484,
+      7.5384063720703125,
+      8.85883903503418
+    ]
+  },
+  {
+    "name": "SM_Flora2",
+    "slots": [
+      "Leaf",
+      "Fir",
+      "Pink",
+      "Gold",
+      "Jade",
+      "Bell",
+      "Orchid"
+    ],
+    "tri": 7936,
+    "size": [
+      6.062030792236328,
+      8.47598648071289,
+      5.948437690734863
+    ]
+  },
+  {
+    "name": "SM_Garden3",
+    "slots": [
+      "Blue",
+      "Stone",
+      "Gold",
+      "Ice",
+      "Tile",
+      "Pearl",
+      "Light",
+      "Satin",
+      "Lumen"
+    ],
+    "tri": 37596,
+    "size": [
+      7.536520004272461,
+      8.855602264404297,
+      8.858838081359863
+    ]
+  },
+  {
+    "name": "SM_Flora3",
+    "slots": [
+      "Leaf",
+      "Jade",
+      "Fir",
+      "Petal",
+      "Gold",
+      "Orchid",
+      "Pink",
+      "Bell"
+    ],
+    "tri": 8508,
+    "size": [
+      8.308736801147461,
+      7.10589599609375,
+      6.490396022796631
+    ]
+  },
+  {
+    "name": "SM_Garden4",
+    "slots": [
+      "Blue",
+      "Stone",
+      "Gold",
+      "Ice",
+      "Tile",
+      "Pearl",
+      "Light",
+      "Satin",
+      "Lumen"
+    ],
+    "tri": 35490,
+    "size": [
+      6.795406341552734,
+      7.3505096435546875,
+      7.924839019775391
+    ]
+  },
+  {
+    "name": "SM_Flora4",
+    "slots": [
+      "Leaf",
+      "Fir",
+      "Jade",
+      "Pink",
+      "Gold",
+      "Orchid",
+      "Bell"
+    ],
+    "tri": 6336,
+    "size": [
+      7.5502777099609375,
+      6.3211517333984375,
+      6.224445343017578
+    ]
+  },
+  {
+    "name": "SM_Garden5",
+    "slots": [
+      "Blue",
+      "Stone",
+      "Gold",
+      "Ice",
+      "Tile",
+      "Pearl",
+      "Light",
+      "Satin",
+      "Lumen"
+    ],
+    "tri": 42680,
+    "size": [
+      10.414665222167969,
+      9.488447189331055,
+      11.193839073181152
+    ]
+  },
+  {
+    "name": "SM_Flora5",
+    "slots": [
+      "Leaf",
+      "Fir",
+      "Jade",
+      "Orchid",
+      "Gold",
+      "Bell",
+      "Pink",
+      "Petal"
+    ],
+    "tri": 10312,
+    "size": [
+      8.907085418701172,
+      10.334747314453125,
+      6.108633995056152
+    ]
+  },
+  {
+    "name": "SM_Garden6",
+    "slots": [
+      "Blue",
+      "Stone",
+      "Gold",
+      "Ice",
+      "Tile",
+      "Pearl",
+      "Light",
+      "Satin",
+      "Lumen"
+    ],
+    "tri": 37556,
+    "size": [
+      9.379486083984375,
+      7.939700126647949,
+      9.325839042663574
+    ]
+  },
+  {
+    "name": "SM_Flora6",
+    "slots": [
+      "Leaf",
+      "Fir",
+      "Pink",
+      "Gold",
+      "Jade",
+      "Bell",
+      "Orchid"
+    ],
+    "tri": 7674,
+    "size": [
+      6.601432800292969,
+      8.313492774963379,
+      5.396872520446777
+    ]
+  },
+  {
+    "name": "SM_Garden7",
+    "slots": [
+      "Blue",
+      "Stone",
+      "Gold",
+      "Ice",
+      "Tile",
+      "Pearl",
+      "Light",
+      "Satin",
+      "Lumen"
+    ],
+    "tri": 35530,
+    "size": [
+      8.5269775390625,
+      6.802303314208984,
+      7.924839019775391
+    ]
+  },
+  {
+    "name": "SM_Flora7",
+    "slots": [
+      "Leaf",
+      "Jade",
+      "Fir",
+      "Petal",
+      "Gold",
+      "Orchid",
+      "Bell"
+    ],
+    "tri": 6118,
+    "size": [
+      6.157707214355469,
+      6.143396377563477,
+      5.766387939453125
+    ]
+  },
+  {
+    "name": "SM_Garden8",
+    "slots": [
+      "Blue",
+      "Stone",
+      "Gold",
+      "Ice",
+      "Tile",
+      "Pearl",
+      "Light",
+      "Satin",
+      "Lumen"
+    ],
+    "tri": 42680,
+    "size": [
+      9.214141845703125,
+      9.772014617919922,
+      10.960338592529297
+    ]
+  },
+  {
+    "name": "SM_Flora8",
+    "slots": [
+      "Leaf",
+      "Jade",
+      "Orchid",
+      "Gold",
+      "Fir",
+      "Pink",
+      "Bell"
+    ],
+    "tri": 9568,
+    "size": [
+      9.958465576171875,
+      8.37363052368164,
+      6.089872360229492
+    ]
+  },
+  {
+    "name": "SM_Garden9",
+    "slots": [
+      "Blue",
+      "Stone",
+      "Gold",
+      "Ice",
+      "Tile",
+      "Pearl",
+      "Light",
+      "Satin",
+      "Lumen"
+    ],
+    "tri": 33492,
+    "size": [
+      6.398048400878906,
+      8.295406341552734,
+      7.45783805847168
+    ]
+  },
+  {
+    "name": "SM_Flora9",
+    "slots": [
+      "Leaf",
+      "Fir",
+      "Jade",
+      "Orchid",
+      "Gold",
+      "Petal",
+      "Pink",
+      "Bell"
+    ],
+    "tri": 6074,
+    "size": [
+      6.652862548828125,
+      6.331356048583984,
+      5.67611837387085
+    ]
+  },
+  {
+    "name": "SM_Garden10",
+    "slots": [
+      "Blue",
+      "Stone",
+      "Gold",
+      "Ice",
+      "Tile",
+      "Pearl",
+      "Light",
+      "Satin",
+      "Lumen",
+      "Glass",
+      "Petal"
+    ],
+    "tri": 54400,
+    "size": [
+      13.143707275390625,
+      13.143760681152344,
+      13.115337371826172
+    ]
+  },
+  {
+    "name": "SM_Flora10",
+    "slots": [
+      "Leaf",
+      "Jade",
+      "Fir",
+      "Pink",
+      "Gold",
+      "Satin",
+      "Light",
+      "Bell",
+      "Orchid"
+    ],
+    "tri": 66134,
+    "size": [
+      12.677604675292969,
+      14.437314987182617,
+      6.467528820037842
+    ]
+  },
+  {
+    "name": "SM_Garden11",
+    "slots": [
+      "Blue",
+      "Stone",
+      "Gold",
+      "Ice",
+      "Tile",
+      "Pearl",
+      "Light",
+      "Satin",
+      "Lumen"
+    ],
+    "tri": 35530,
+    "size": [
+      8.9163818359375,
+      7.385936737060547,
+      8.625337600708008
+    ]
+  },
+  {
+    "name": "SM_Flora11",
+    "slots": [
+      "Leaf",
+      "Fir",
+      "Jade",
+      "Petal",
+      "Gold",
+      "Bell",
+      "Orchid",
+      "Pink"
+    ],
+    "tri": 8476,
+    "size": [
+      6.2904815673828125,
+      6.4048566818237305,
+      6.172330379486084
+    ]
+  },
+  {
+    "name": "SM_Garden12",
+    "slots": [
+      "Blue",
+      "Stone",
+      "Gold",
+      "Ice",
+      "Tile",
+      "Pearl",
+      "Light",
+      "Satin",
+      "Lumen"
+    ],
+    "tri": 37556,
+    "size": [
+      8.981094360351562,
+      7.749090194702148,
+      9.092338562011719
+    ]
+  },
+  {
+    "name": "SM_Flora12",
+    "slots": [
+      "Leaf",
+      "Pink",
+      "Gold",
+      "Jade",
+      "Fir",
+      "Orchid",
+      "Bell"
+    ],
+    "tri": 8604,
+    "size": [
+      6.8855133056640625,
+      8.43918228149414,
+      6.511568546295166
+    ]
+  },
+  {
+    "name": "SM_Garden13",
+    "slots": [
+      "Blue",
+      "Stone",
+      "Gold",
+      "Ice",
+      "Tile",
+      "Pearl",
+      "Light",
+      "Satin",
+      "Lumen"
+    ],
+    "tri": 35490,
+    "size": [
+      8.657264709472656,
+      7.190311431884766,
+      8.391838073730469
+    ]
+  },
+  {
+    "name": "SM_Flora13",
+    "slots": [
+      "Leaf",
+      "Orchid",
+      "Gold",
+      "Jade",
+      "Fir",
+      "Petal",
+      "Bell",
+      "Pink"
+    ],
+    "tri": 7552,
+    "size": [
+      7.148353576660156,
+      6.955661773681641,
+      5.613439559936523
+    ]
+  },
+  {
+    "name": "SM_Garden14",
+    "slots": [
+      "Blue",
+      "Stone",
+      "Gold",
+      "Ice",
+      "Tile",
+      "Pearl",
+      "Light",
+      "Satin",
+      "Lumen"
+    ],
+    "tri": 37556,
+    "size": [
+      8.91998291015625,
+      7.9193267822265625,
+      9.325839042663574
+    ]
+  },
+  {
+    "name": "SM_Flora14",
+    "slots": [
+      "Leaf",
+      "Fir",
+      "Bell",
+      "Gold",
+      "Jade",
+      "Pink",
+      "Orchid"
+    ],
+    "tri": 8736,
+    "size": [
+      8.292854309082031,
+      7.9188690185546875,
+      6.266814708709717
+    ]
+  },
+  {
+    "name": "SM_Garden0",
+    "slots": [
+      "Blue",
+      "Stone",
+      "Gold",
+      "Ice",
+      "Tile",
+      "Pearl",
+      "Light",
+      "Satin",
+      "Lumen"
+    ],
+    "tri": 63946,
+    "size": [
+      26.143705368041992,
+      26.143760681152344,
+      13.952424049377441
+    ]
+  },
+  {
+    "name": "SM_Flora0",
+    "slots": [
+      "Leaf",
+      "Jade",
+      "Fir",
+      "Orchid",
+      "Gold",
+      "Satin",
+      "Light",
+      "Pink",
+      "Bell"
+    ],
+    "tri": 76306,
+    "size": [
+      24.040359497070312,
+      21.13547134399414,
+      6.479654312133789
+    ]
+  },
+  {
+    "name": "SM_Keyboard",
+    "slots": [
+      "Pearl",
+      "Gold",
+      "Jet",
+      "Satin",
+      "Lumen",
+      "Light",
+      "Blue"
+    ],
+    "tri": 17612,
+    "size": [
+      23.215354919433594,
+      22.244857788085938,
+      8.679693222045898
+    ]
+  },
+  {
+    "name": "SM_Piano",
+    "slots": [
+      "Blue",
+      "Gold",
+      "Satin",
+      "Light",
+      "Ice"
+    ],
+    "tri": 214864,
+    "size": [
+      72.73451232910156,
+      63.317283630371094,
+      57.945884704589844
+    ]
+  },
+  {
+    "name": "SM_Atrium",
+    "slots": [
+      "Blue",
+      "Gold",
+      "Petal",
+      "Satin",
+      "Light",
+      "Glass",
+      "Lumen",
+      "Tile",
+      "Pearl",
+      "Stone"
+    ],
+    "tri": 193754,
+    "size": [
+      73.23433685302734,
+      64.79438018798828,
+      17.639724731445312
+    ]
+  },
+  {
+    "name": "SM_Quartet",
+    "slots": [
+      "Fiddle",
+      "FiddleRim",
+      "FiddleInk",
+      "Bass",
+      "BassRim",
+      "BassInk",
+      "Harp",
+      "HarpRim",
+      "Horn",
+      "HornRim"
+    ],
+    "tri": 8496,
+    "size": [
+      10.913925170898438,
+      17.17430877685547,
+      7.118740081787109
+    ]
+  },
+  {
+    "name": "SM_Treble",
+    "slots": [
+      "Glass",
+      "Gold",
+      "Pearl",
+      "Light",
+      "Ice",
+      "Blue",
+      "Petal",
+      "Satin"
+    ],
+    "tri": 32288,
+    "size": [
+      3.610445976257324,
+      20.4200439453125,
+      26.612224578857422
+    ]
+  },
+  {
+    "name": "SM_Grove",
+    "slots": [
+      "Wood",
+      "Pink",
+      "Orchid",
+      "Light",
+      "Petal",
+      "Jade",
+      "Bell",
+      "Gold",
+      "Fir",
+      "Leaf"
+    ],
+    "tri": 227652,
+    "size": [
+      96.3709945678711,
+      129.82962036132812,
+      14.963571548461914
+    ]
+  },
+  {
+    "name": "SM_Dust",
+    "slots": [
+      "Dust",
+      "Star",
+      "Comet",
+      "Moon",
+      "Note",
+      "Ripple"
+    ],
+    "tri": 81272,
+    "size": [
+      613.2303466796875,
+      539.0397338867188,
+      374.33697509765625
+    ]
+  },
+  {
+    "name": "SM_Filigree",
+    "slots": [
+      "Gold",
+      "Light",
+      "Pearl",
+      "Lumen",
+      "Satin",
+      "Ice"
+    ],
+    "tri": 77996,
+    "size": [
+      74.85458374023438,
+      60.01902770996094,
+      38.318843841552734
+    ]
+  },
+  {
+    "name": "SM_Inlay",
+    "slots": [
+      "FiddleInk",
+      "FiddleRim",
+      "BassInk",
+      "BassRim",
+      "HornRim"
+    ],
+    "tri": 4508,
+    "size": [
+      6.8643341064453125,
+      11.186973571777344,
+      6.268898010253906
+    ]
+  },
+  {
+    "name": "SM_Bowers",
+    "slots": [
+      "Blue",
+      "Gold",
+      "Leaf",
+      "Petal",
+      "Satin",
+      "Light",
+      "Orchid",
+      "Jade",
+      "Bell",
+      "Pink"
+    ],
+    "tri": 193146,
+    "size": [
+      96.16594696044922,
+      86.2297592163086,
+      18.341493606567383
+    ]
+  }
+]

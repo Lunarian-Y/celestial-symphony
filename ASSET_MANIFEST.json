@@ -1,0 +1,1576 @@
+{
+  "schema_version": "1.0",
+  "scene_name": "celestial-symphony",
+  "project_name": "Astral",
+  "engine_version": "5.9",
+  "blender_version": "Blender 5.2.2 LTS",
+  "runtime_mode": "blueprint_only",
+  "coordinate_contract": {
+    "blender_units": "meters",
+    "ue_units": "centimeters",
+    "scale_factor": 100.0,
+    "hero_forward_blender": "scene specific; see layout.py",
+    "normal_format_ue": "DirectX (Y-)",
+    "transform": "UE cm = 100 * (Blender X, -Blender Y, Blender Z); shared world origin"
+  },
+  "home_camera": {
+    "location_cm": [
+      -2900,
+      130.0,
+      2630.0
+    ],
+    "rotation_deg": [
+      -23,
+      -1.8,
+      0
+    ],
+    "fov_deg": 106.2602047,
+    "aspect_ratio": 1.7778,
+    "exposure_mode": "clamped_manual",
+    "reset_semantics": "camera_only"
+  },
+  "assets": [
+    {
+      "name": "SM_Cosmos",
+      "slots": [
+        "Sky"
+      ],
+      "tri": 7836,
+      "size": [
+        3400.0,
+        3400.0,
+        3398.253173828125
+      ],
+      "fbx": "Art/SM_Cosmos.fbx",
+      "sha256": "cb2efc54f6bf6cd16f6ea6c6202145491ec65ceb2d271c682fcfbac58d8db198",
+      "ue": "/Game/Symphony/SM_Cosmos"
+    },
+    {
+      "name": "SM_Staff",
+      "slots": [
+        "Ray",
+        "Light",
+        "Veil",
+        "Moon"
+      ],
+      "tri": 147250,
+      "size": [
+        109.18938446044922,
+        158.3515625,
+        10.321967124938965
+      ],
+      "fbx": "Art/SM_Staff.fbx",
+      "sha256": "593a46ce9c19c42aa32784884083a5e1f6de6ecd805a7971dd74da6fd4a1c262",
+      "ue": "/Game/SymphonyGold/SM_Staff"
+    },
+    {
+      "name": "SM_Garden1",
+      "slots": [
+        "Blue",
+        "Stone",
+        "Gold",
+        "Ice",
+        "Tile",
+        "Pearl",
+        "Light",
+        "Satin",
+        "Lumen"
+      ],
+      "tri": 42680,
+      "size": [
+        9.711590766906738,
+        9.239200592041016,
+        10.960338592529297
+      ],
+      "fbx": "Art/SM_Garden1.fbx",
+      "sha256": "a4a92a45888201db85156b36503a3782a0dcbc6fdfafb9ebc61ed1f67c43c024",
+      "ue": "/Game/SymphonyGold/SM_Garden1"
+    },
+    {
+      "name": "SM_Flora1",
+      "slots": [
+        "Leaf",
+        "Jade",
+        "Fir",
+        "Petal",
+        "Gold",
+        "Satin",
+        "Light",
+        "Orchid",
+        "Pink",
+        "Bell"
+      ],
+      "tri": 46046,
+      "size": [
+        8.263216018676758,
+        10.405019760131836,
+        6.448050498962402
+      ],
+      "fbx": "Art/SM_Flora1.fbx",
+      "sha256": "c0de38b9a7e0a86d093484136e1f0e2655b613e783496de9608621988805dfbb",
+      "ue": "/Game/Symphony/SM_Flora1"
+    },
+    {
+      "name": "SM_Garden2",
+      "slots": [
+        "Blue",
+        "Stone",
+        "Gold",
+        "Ice",
+        "Tile",
+        "Pearl",
+        "Light",
+        "Satin",
+        "Lumen"
+      ],
+      "tri": 37556,
+      "size": [
+        8.616146087646484,
+        7.5384063720703125,
+        8.85883903503418
+      ],
+      "fbx": "Art/SM_Garden2.fbx",
+      "sha256": "7baad4ba4b78ac83d2b5825eca308a1cd84eb9a10645dc53f6f9fac572c9758d",
+      "ue": "/Game/SymphonyGold/SM_Garden2"
+    },
+    {
+      "name": "SM_Flora2",
+      "slots": [
+        "Leaf",
+        "Fir",
+        "Pink",
+        "Gold",
+        "Jade",
+        "Bell",
+        "Orchid"
+      ],
+      "tri": 7936,
+      "size": [
+        6.062030792236328,
+        8.47598648071289,
+        5.948437690734863
+      ],
+      "fbx": "Art/SM_Flora2.fbx",
+      "sha256": "47a4191213156a4ffc121285786c742a87cfd1ee52b4079ec541c3eda64c3fbb",
+      "ue": "/Game/Symphony/SM_Flora2"
+    },
+    {
+      "name": "SM_Garden3",
+      "slots": [
+        "Blue",
+        "Stone",
+        "Gold",
+        "Ice",
+        "Tile",
+        "Pearl",
+        "Light",
+        "Satin",
+        "Lumen"
+      ],
+      "tri": 37596,
+      "size": [
+        7.536520004272461,
+        8.855602264404297,
+        8.858838081359863
+      ],
+      "fbx": "Art/SM_Garden3.fbx",
+      "sha256": "7002014224df8de30b6a4559973e0e7daf77cd7af77f2415a415096743cd4dd6",
+      "ue": "/Game/SymphonyGold/SM_Garden3"
+    },
+    {
+      "name": "SM_Flora3",
+      "slots": [
+        "Leaf",
+        "Jade",
+        "Fir",
+        "Petal",
+        "Gold",
+        "Orchid",
+        "Pink",
+        "Bell"
+      ],
+      "tri": 8508,
+      "size": [
+        8.308736801147461,
+        7.10589599609375,
+        6.490396022796631
+      ],
+      "fbx": "Art/SM_Flora3.fbx",
+      "sha256": "7f37d9aecd24a17d81f5fb539531c566c2034ad80e568aee386b8360675d8009",
+      "ue": "/Game/Symphony/SM_Flora3"
+    },
+    {
+      "name": "SM_Garden4",
+      "slots": [
+        "Blue",
+        "Stone",
+        "Gold",
+        "Ice",
+        "Tile",
+        "Pearl",
+        "Light",
+        "Satin",
+        "Lumen"
+      ],
+      "tri": 35490,
+      "size": [
+        6.795406341552734,
+        7.3505096435546875,
+        7.924839019775391
+      ],
+      "fbx": "Art/SM_Garden4.fbx",
+      "sha256": "be211a257802576f5b0e3964ca066d30cddbfe1899673c1c1a4682af280da1f3",
+      "ue": "/Game/SymphonyGold/SM_Garden4"
+    },
+    {
+      "name": "SM_Flora4",
+      "slots": [
+        "Leaf",
+        "Fir",
+        "Jade",
+        "Pink",
+        "Gold",
+        "Orchid",
+        "Bell"
+      ],
+      "tri": 6336,
+      "size": [
+        7.5502777099609375,
+        6.3211517333984375,
+        6.224445343017578
+      ],
+      "fbx": "Art/SM_Flora4.fbx",
+      "sha256": "953a8c486d9610a1e6431b8bae3ccc6dbcc87d62c25ad50a71a0f2b539c6748e",
+      "ue": "/Game/Symphony/SM_Flora4"
+    },
+    {
+      "name": "SM_Garden5",
+      "slots": [
+        "Blue",
+        "Stone",
+        "Gold",
+        "Ice",
+        "Tile",
+        "Pearl",
+        "Light",
+        "Satin",
+        "Lumen"
+      ],
+      "tri": 42680,
+      "size": [
+        10.414665222167969,
+        9.488447189331055,
+        11.193839073181152
+      ],
+      "fbx": "Art/SM_Garden5.fbx",
+      "sha256": "c57073dd19b3a0976c6cf306b31e497bc37507f177d18dabf99d7595fb7187e6",
+      "ue": "/Game/SymphonyGold/SM_Garden5"
+    },
+    {
+      "name": "SM_Flora5",
+      "slots": [
+        "Leaf",
+        "Fir",
+        "Jade",
+        "Orchid",
+        "Gold",
+        "Bell",
+        "Pink",
+        "Petal"
+      ],
+      "tri": 10312,
+      "size": [
+        8.907085418701172,
+        10.334747314453125,
+        6.108633995056152
+      ],
+      "fbx": "Art/SM_Flora5.fbx",
+      "sha256": "0c7517bb509bba189d95edd60b95d46683313dedb1d5e6c46a0640defe7338d9",
+      "ue": "/Game/Symphony/SM_Flora5"
+    },
+    {
+      "name": "SM_Garden6",
+      "slots": [
+        "Blue",
+        "Stone",
+        "Gold",
+        "Ice",
+        "Tile",
+        "Pearl",
+        "Light",
+        "Satin",
+        "Lumen"
+      ],
+      "tri": 37556,
+      "size": [
+        9.379486083984375,
+        7.939700126647949,
+        9.325839042663574
+      ],
+      "fbx": "Art/SM_Garden6.fbx",
+      "sha256": "edab8eab67617b508a882c2117443a1489746153d106dd148f6f02705faecbf7",
+      "ue": "/Game/SymphonyGold/SM_Garden6"
+    },
+    {
+      "name": "SM_Flora6",
+      "slots": [
+        "Leaf",
+        "Fir",
+        "Pink",
+        "Gold",
+        "Jade",
+        "Bell",
+        "Orchid"
+      ],
+      "tri": 7674,
+      "size": [
+        6.601432800292969,
+        8.313492774963379,
+        5.396872520446777
+      ],
+      "fbx": "Art/SM_Flora6.fbx",
+      "sha256": "201583019f71f463c2774376ca4f79ff5f1ab0ee3df81daf84752ef8b14b319a",
+      "ue": "/Game/Symphony/SM_Flora6"
+    },
+    {
+      "name": "SM_Garden7",
+      "slots": [
+        "Blue",
+        "Stone",
+        "Gold",
+        "Ice",
+        "Tile",
+        "Pearl",
+        "Light",
+        "Satin",
+        "Lumen"
+      ],
+      "tri": 35530,
+      "size": [
+        8.5269775390625,
+        6.802303314208984,
+        7.924839019775391
+      ],
+      "fbx": "Art/SM_Garden7.fbx",
+      "sha256": "8dd1cc136cfd5b2954cca8ecc7fdcdec506aec5157817c65c0294605906afeda",
+      "ue": "/Game/SymphonyGold/SM_Garden7"
+    },
+    {
+      "name": "SM_Flora7",
+      "slots": [
+        "Leaf",
+        "Jade",
+        "Fir",
+        "Petal",
+        "Gold",
+        "Orchid",
+        "Bell"
+      ],
+      "tri": 6118,
+      "size": [
+        6.157707214355469,
+        6.143396377563477,
+        5.766387939453125
+      ],
+      "fbx": "Art/SM_Flora7.fbx",
+      "sha256": "91852ff812ead53bad64f82cf3681accf7c5aa661b99752237cd98e344f4ed33",
+      "ue": "/Game/Symphony/SM_Flora7"
+    },
+    {
+      "name": "SM_Garden8",
+      "slots": [
+        "Blue",
+        "Stone",
+        "Gold",
+        "Ice",
+        "Tile",
+        "Pearl",
+        "Light",
+        "Satin",
+        "Lumen"
+      ],
+      "tri": 42680,
+      "size": [
+        9.214141845703125,
+        9.772014617919922,
+        10.960338592529297
+      ],
+      "fbx": "Art/SM_Garden8.fbx",
+      "sha256": "b7c0fe499cc32305a12911212368001635bf365bd4d17f792880d622ef17fe28",
+      "ue": "/Game/SymphonyGold/SM_Garden8"
+    },
+    {
+      "name": "SM_Flora8",
+      "slots": [
+        "Leaf",
+        "Jade",
+        "Orchid",
+        "Gold",
+        "Fir",
+        "Pink",
+        "Bell"
+      ],
+      "tri": 9568,
+      "size": [
+        9.958465576171875,
+        8.37363052368164,
+        6.089872360229492
+      ],
+      "fbx": "Art/SM_Flora8.fbx",
+      "sha256": "49822fa486d94a26770178c49451ba44dd7e511ee8d281d7123855fc1280c0d0",
+      "ue": "/Game/Symphony/SM_Flora8"
+    },
+    {
+      "name": "SM_Garden9",
+      "slots": [
+        "Blue",
+        "Stone",
+        "Gold",
+        "Ice",
+        "Tile",
+        "Pearl",
+        "Light",
+        "Satin",
+        "Lumen"
+      ],
+      "tri": 33492,
+      "size": [
+        6.398048400878906,
+        8.295406341552734,
+        7.45783805847168
+      ],
+      "fbx": "Art/SM_Garden9.fbx",
+      "sha256": "6483cc77ac52d1eb5cd128c6c18c43301977814141962873759e01261925880f",
+      "ue": "/Game/SymphonyGold/SM_Garden9"
+    },
+    {
+      "name": "SM_Flora9",
+      "slots": [
+        "Leaf",
+        "Fir",
+        "Jade",
+        "Orchid",
+        "Gold",
+        "Petal",
+        "Pink",
+        "Bell"
+      ],
+      "tri": 6074,
+      "size": [
+        6.652862548828125,
+        6.331356048583984,
+        5.67611837387085
+      ],
+      "fbx": "Art/SM_Flora9.fbx",
+      "sha256": "39b38667ff2cc1753105236ca6db4976a0a39e927549bf731d67ca384946d475",
+      "ue": "/Game/Symphony/SM_Flora9"
+    },
+    {
+      "name": "SM_Garden10",
+      "slots": [
+        "Blue",
+        "Stone",
+        "Gold",
+        "Ice",
+        "Tile",
+        "Pearl",
+        "Light",
+        "Satin",
+        "Lumen",
+        "Glass",
+        "Petal"
+      ],
+      "tri": 54400,
+      "size": [
+        13.143707275390625,
+        13.143760681152344,
+        13.115337371826172
+      ],
+      "fbx": "Art/SM_Garden10.fbx",
+      "sha256": "0211daff5c5c42e01eb7a894b3496c32887dfe600da5ff1bc61f3f11cc8799f4",
+      "ue": "/Game/SymphonyGold/SM_Garden10"
+    },
+    {
+      "name": "SM_Flora10",
+      "slots": [
+        "Leaf",
+        "Jade",
+        "Fir",
+        "Pink",
+        "Gold",
+        "Satin",
+        "Light",
+        "Bell",
+        "Orchid"
+      ],
+      "tri": 66134,
+      "size": [
+        12.677604675292969,
+        14.437314987182617,
+        6.467528820037842
+      ],
+      "fbx": "Art/SM_Flora10.fbx",
+      "sha256": "289d9f7d037ee91159174fdc94cec9f868a25c7537ae3c5b2730204ce7b85e2d",
+      "ue": "/Game/Symphony/SM_Flora10"
+    },
+    {
+      "name": "SM_Garden11",
+      "slots": [
+        "Blue",
+        "Stone",
+        "Gold",
+        "Ice",
+        "Tile",
+        "Pearl",
+        "Light",
+        "Satin",
+        "Lumen"
+      ],
+      "tri": 35530,
+      "size": [
+        8.9163818359375,
+        7.385936737060547,
+        8.625337600708008
+      ],
+      "fbx": "Art/SM_Garden11.fbx",
+      "sha256": "d2ed87dec9311d2dcb8364b3863bff54346ce5e6e1c63e90a85e5e8052c0fa5e",
+      "ue": "/Game/SymphonyGold/SM_Garden11"
+    },
+    {
+      "name": "SM_Flora11",
+      "slots": [
+        "Leaf",
+        "Fir",
+        "Jade",
+        "Petal",
+        "Gold",
+        "Bell",
+        "Orchid",
+        "Pink"
+      ],
+      "tri": 8476,
+      "size": [
+        6.2904815673828125,
+        6.4048566818237305,
+        6.172330379486084
+      ],
+      "fbx": "Art/SM_Flora11.fbx",
+      "sha256": "f5f539cc2376784fdaac53c2dec6a061a4605a158bb5ded69006074f80f1776c",
+      "ue": "/Game/Symphony/SM_Flora11"
+    },
+    {
+      "name": "SM_Garden12",
+      "slots": [
+        "Blue",
+        "Stone",
+        "Gold",
+        "Ice",
+        "Tile",
+        "Pearl",
+        "Light",
+        "Satin",
+        "Lumen"
+      ],
+      "tri": 37556,
+      "size": [
+        8.981094360351562,
+        7.749090194702148,
+        9.092338562011719
+      ],
+      "fbx": "Art/SM_Garden12.fbx",
+      "sha256": "35beab3f194c52ce241935cdac5336259c741e79b746cfa3995072a479b8c2e5",
+      "ue": "/Game/SymphonyGold/SM_Garden12"
+    },
+    {
+      "name": "SM_Flora12",
+      "slots": [
+        "Leaf",
+        "Pink",
+        "Gold",
+        "Jade",
+        "Fir",
+        "Orchid",
+        "Bell"
+      ],
+      "tri": 8604,
+      "size": [
+        6.8855133056640625,
+        8.43918228149414,
+        6.511568546295166
+      ],
+      "fbx": "Art/SM_Flora12.fbx",
+      "sha256": "04fe6a7267355ecaf0cb39e5c8f6f8dedbe7b4e18423814499c5380d217370c2",
+      "ue": "/Game/Symphony/SM_Flora12"
+    },
+    {
+      "name": "SM_Garden13",
+      "slots": [
+        "Blue",
+        "Stone",
+        "Gold",
+        "Ice",
+        "Tile",
+        "Pearl",
+        "Light",
+        "Satin",
+        "Lumen"
+      ],
+      "tri": 35490,
+      "size": [
+        8.657264709472656,
+        7.190311431884766,
+        8.391838073730469
+      ],
+      "fbx": "Art/SM_Garden13.fbx",
+      "sha256": "a52d8319b76721da84668fc277c25f9b49b28225575a57cecbea24be9ff1b39c",
+      "ue": "/Game/SymphonyGold/SM_Garden13"
+    },
+    {
+      "name": "SM_Flora13",
+      "slots": [
+        "Leaf",
+        "Orchid",
+        "Gold",
+        "Jade",
+        "Fir",
+        "Petal",
+        "Bell",
+        "Pink"
+      ],
+      "tri": 7552,
+      "size": [
+        7.148353576660156,
+        6.955661773681641,
+        5.613439559936523
+      ],
+      "fbx": "Art/SM_Flora13.fbx",
+      "sha256": "c41117905ae38c84c72fd251c1f463fb02d650654d370412891db175d8d49e1a",
+      "ue": "/Game/Symphony/SM_Flora13"
+    },
+    {
+      "name": "SM_Garden14",
+      "slots": [
+        "Blue",
+        "Stone",
+        "Gold",
+        "Ice",
+        "Tile",
+        "Pearl",
+        "Light",
+        "Satin",
+        "Lumen"
+      ],
+      "tri": 37556,
+      "size": [
+        8.91998291015625,
+        7.9193267822265625,
+        9.325839042663574
+      ],
+      "fbx": "Art/SM_Garden14.fbx",
+      "sha256": "4d6173696f2bfdb02a217b710fa4f4f8a0aa3c34e8c48c6fe17834f9b0770eb2",
+      "ue": "/Game/SymphonyGold/SM_Garden14"
+    },
+    {
+      "name": "SM_Flora14",
+      "slots": [
+        "Leaf",
+        "Fir",
+        "Bell",
+        "Gold",
+        "Jade",
+        "Pink",
+        "Orchid"
+      ],
+      "tri": 8736,
+      "size": [
+        8.292854309082031,
+        7.9188690185546875,
+        6.266814708709717
+      ],
+      "fbx": "Art/SM_Flora14.fbx",
+      "sha256": "603a1f8bcb14217537a8af2191840d9c3a60bb6b4231ff892030740fd9894a4d",
+      "ue": "/Game/Symphony/SM_Flora14"
+    },
+    {
+      "name": "SM_Garden0",
+      "slots": [
+        "Blue",
+        "Stone",
+        "Gold",
+        "Ice",
+        "Tile",
+        "Pearl",
+        "Light",
+        "Satin",
+        "Lumen"
+      ],
+      "tri": 63946,
+      "size": [
+        26.143705368041992,
+        26.143760681152344,
+        13.952424049377441
+      ],
+      "fbx": "Art/SM_Garden0.fbx",
+      "sha256": "8bb46f80dff44e557c71cca31ba2e99f6a1e4c2f14fc94c87ef5d7dc5876b185",
+      "ue": "/Game/SymphonyGold/SM_Garden0"
+    },
+    {
+      "name": "SM_Flora0",
+      "slots": [
+        "Leaf",
+        "Jade",
+        "Fir",
+        "Orchid",
+        "Gold",
+        "Satin",
+        "Light",
+        "Pink",
+        "Bell"
+      ],
+      "tri": 76306,
+      "size": [
+        24.040359497070312,
+        21.13547134399414,
+        6.479654312133789
+      ],
+      "fbx": "Art/SM_Flora0.fbx",
+      "sha256": "9f1209ac258301d0a59dfbb6e5edb672ed48225275b4836a446e61aa92bbb192",
+      "ue": "/Game/Symphony/SM_Flora0"
+    },
+    {
+      "name": "SM_Keyboard",
+      "slots": [
+        "Pearl",
+        "Gold",
+        "Jet",
+        "Satin",
+        "Lumen",
+        "Light",
+        "Blue"
+      ],
+      "tri": 17612,
+      "size": [
+        23.215354919433594,
+        22.244857788085938,
+        8.679693222045898
+      ],
+      "fbx": "Art/SM_Keyboard.fbx",
+      "sha256": "a6cc4b0d40700bed39d76f9ef91dcd0b4d24b7d8fe12d52ecef7e8d6301922e6",
+      "ue": "/Game/SymphonyGold/SM_Keyboard"
+    },
+    {
+      "name": "SM_Piano",
+      "slots": [
+        "Blue",
+        "Gold",
+        "Satin",
+        "Light",
+        "Ice"
+      ],
+      "tri": 214864,
+      "size": [
+        72.73451232910156,
+        63.317283630371094,
+        57.945884704589844
+      ],
+      "fbx": "Art/SM_Piano.fbx",
+      "sha256": "5fb34a6f1611a0518a39c55c56c80a02379cde881e0e652591f1ed82370a0ee8",
+      "ue": "/Game/SymphonyGold/SM_Piano"
+    },
+    {
+      "name": "SM_Atrium",
+      "slots": [
+        "Blue",
+        "Gold",
+        "Petal",
+        "Satin",
+        "Light",
+        "Glass",
+        "Lumen",
+        "Tile",
+        "Pearl",
+        "Stone"
+      ],
+      "tri": 193754,
+      "size": [
+        73.23433685302734,
+        64.79438018798828,
+        17.639724731445312
+      ],
+      "fbx": "Art/SM_Atrium.fbx",
+      "sha256": "51a45ea6fd139b03a3293e5d18ca573f41fadb3962ef04107a1773647f418c6f",
+      "ue": "/Game/SymphonyGold/SM_Atrium"
+    },
+    {
+      "name": "SM_Quartet",
+      "slots": [
+        "Fiddle",
+        "FiddleRim",
+        "FiddleInk",
+        "Bass",
+        "BassRim",
+        "BassInk",
+        "Harp",
+        "HarpRim",
+        "Horn",
+        "HornRim"
+      ],
+      "tri": 8496,
+      "size": [
+        10.913925170898438,
+        17.17430877685547,
+        7.118740081787109
+      ],
+      "fbx": "Art/SM_Quartet.fbx",
+      "sha256": "8eed452e8c828a3e231325d207810feaaa30c484a3da01728db8575b516ead00",
+      "ue": "/Game/SymphonyGold/SM_Quartet"
+    },
+    {
+      "name": "SM_Treble",
+      "slots": [
+        "Glass",
+        "Gold",
+        "Pearl",
+        "Light",
+        "Ice",
+        "Blue",
+        "Petal",
+        "Satin"
+      ],
+      "tri": 32288,
+      "size": [
+        3.610445976257324,
+        20.4200439453125,
+        26.612224578857422
+      ],
+      "fbx": "Art/SM_Treble.fbx",
+      "sha256": "65a2c63626aafb5f4bd608c49279c9016bb7cd2c0886a2b5de0cf6600a9845c1",
+      "ue": "/Game/SymphonyGold/SM_Treble"
+    },
+    {
+      "name": "SM_Grove",
+      "slots": [
+        "Wood",
+        "Pink",
+        "Orchid",
+        "Light",
+        "Petal",
+        "Jade",
+        "Bell",
+        "Gold",
+        "Fir",
+        "Leaf"
+      ],
+      "tri": 227652,
+      "size": [
+        96.3709945678711,
+        129.82962036132812,
+        14.963571548461914
+      ],
+      "fbx": "Art/SM_Grove.fbx",
+      "sha256": "59e6af69fa37af0935e044d1485d86641c0ce3b4c80b9a0ed747908a562eaf7d",
+      "ue": "/Game/SymphonyGold/SM_Grove"
+    },
+    {
+      "name": "SM_Dust",
+      "slots": [
+        "Dust",
+        "Star",
+        "Comet",
+        "Moon",
+        "Note",
+        "Ripple"
+      ],
+      "tri": 81272,
+      "size": [
+        613.2303466796875,
+        539.0397338867188,
+        374.33697509765625
+      ],
+      "fbx": "Art/SM_Dust.fbx",
+      "sha256": "b8a6d10d972c87ebebcd8124be42ddb71a1262d6a813732769f1b5e2844c668c",
+      "ue": "/Game/SymphonyGold/SM_Dust"
+    },
+    {
+      "name": "SM_Filigree",
+      "slots": [
+        "Gold",
+        "Light",
+        "Pearl",
+        "Lumen",
+        "Satin",
+        "Ice"
+      ],
+      "tri": 77996,
+      "size": [
+        74.85458374023438,
+        60.01902770996094,
+        38.318843841552734
+      ],
+      "fbx": "Art/SM_Filigree.fbx",
+      "sha256": "38dbf2e963351c85b757da2ab32c0b24b55a410c9abad50165303dc2ae61ca76",
+      "ue": "/Game/Cantabile/SM_Filigree"
+    },
+    {
+      "name": "SM_Inlay",
+      "slots": [
+        "FiddleInk",
+        "FiddleRim",
+        "BassInk",
+        "BassRim",
+        "HornRim"
+      ],
+      "tri": 4508,
+      "size": [
+        6.8643341064453125,
+        11.186973571777344,
+        6.268898010253906
+      ],
+      "fbx": "Art/SM_Inlay.fbx",
+      "sha256": "190f07201235532011d74b6ec116d711e1e63cb5c97c9dc319178a735b92492a",
+      "ue": "/Game/Cantabile/SM_Inlay"
+    },
+    {
+      "name": "SM_Bowers",
+      "slots": [
+        "Blue",
+        "Gold",
+        "Leaf",
+        "Petal",
+        "Satin",
+        "Light",
+        "Orchid",
+        "Jade",
+        "Bell",
+        "Pink"
+      ],
+      "tri": 193146,
+      "size": [
+        96.16594696044922,
+        86.2297592163086,
+        18.341493606567383
+      ],
+      "fbx": "Art/SM_Bowers.fbx",
+      "sha256": "dafd13236e2a38028f8a4e552b01ea31b52bf49018088976c963ed92221db063",
+      "ue": "/Game/Cantabile/SM_Bowers"
+    }
+  ],
+  "materials": {
+    "Gold": [
+      "f7b860",
+      1,
+      0.23,
+      0.44
+    ],
+    "Satin": [
+      "e6a354",
+      1,
+      0.39,
+      0.24
+    ],
+    "Bronze": [
+      "a75728",
+      1,
+      0.4,
+      0.15
+    ],
+    "Blue": [
+      "282961",
+      0,
+      0.19,
+      0.51
+    ],
+    "Jet": [
+      "170f26",
+      0,
+      0.14,
+      0.18
+    ],
+    "Pearl": [
+      "e8d2c9",
+      0,
+      0.29,
+      0.23
+    ],
+    "Stone": [
+      "aaa3c7",
+      0,
+      0.43,
+      0.21
+    ],
+    "Tile": [
+      "78689c",
+      0,
+      0.44,
+      0.27
+    ],
+    "Light": [
+      "ffb644",
+      0,
+      0.3,
+      3.4
+    ],
+    "Lumen": [
+      "ffce74",
+      0,
+      0.2,
+      7
+    ],
+    "Ice": [
+      "9cafff",
+      0,
+      0.14,
+      1.1
+    ],
+    "Glass": [
+      "baa6ff",
+      0,
+      0.17,
+      0.92
+    ],
+    "Ray": [
+      "ffae49",
+      0,
+      0.18,
+      1.35
+    ],
+    "Moon": [
+      "cfbbff",
+      0,
+      0.19,
+      0.86
+    ],
+    "Veil": [
+      "ffce86",
+      0,
+      0.15,
+      1.8
+    ],
+    "Leaf": [
+      "54713b",
+      0,
+      0.56,
+      0.32
+    ],
+    "Jade": [
+      "92a853",
+      0,
+      0.57,
+      0.35
+    ],
+    "Fir": [
+      "254c38",
+      0,
+      0.58,
+      0.31
+    ],
+    "Petal": [
+      "fff1f5",
+      0,
+      0.48,
+      0.75
+    ],
+    "Orchid": [
+      "ac70f0",
+      0,
+      0.52,
+      0.7
+    ],
+    "Pink": [
+      "fbacce",
+      0,
+      0.42,
+      0.61
+    ],
+    "Bell": [
+      "7961c7",
+      0,
+      0.46,
+      0.5
+    ],
+    "Wood": [
+      "79412f",
+      0,
+      0.4,
+      0.26
+    ],
+    "Dust": [
+      "ffbf58",
+      0,
+      0.36,
+      6
+    ],
+    "Star": [
+      "fff0ce",
+      0,
+      0.1,
+      8
+    ],
+    "Comet": [
+      "b3dfff",
+      0,
+      0.1,
+      4
+    ],
+    "Sky": [
+      "ffffff",
+      0,
+      1,
+      1
+    ],
+    "Fiddle": [
+      "99451b",
+      0,
+      0.31,
+      0.34
+    ],
+    "Bass": [
+      "712913",
+      0,
+      0.3,
+      0.36
+    ],
+    "Harp": [
+      "ffc15d",
+      1,
+      0.26,
+      0.72
+    ],
+    "Horn": [
+      "ffb441",
+      1,
+      0.2,
+      0.7
+    ],
+    "Note": [
+      "ffd66c",
+      1,
+      0.23,
+      2.3
+    ],
+    "FiddleRim": [
+      "ffda75",
+      1,
+      0.24,
+      1.27
+    ],
+    "FiddleInk": [
+      "250e16",
+      0,
+      0.22,
+      0.075
+    ],
+    "BassRim": [
+      "ffda75",
+      1,
+      0.24,
+      1.27
+    ],
+    "BassInk": [
+      "250e16",
+      0,
+      0.22,
+      0.075
+    ],
+    "HarpRim": [
+      "ffda75",
+      1,
+      0.24,
+      1.27
+    ],
+    "HarpInk": [
+      "250e16",
+      0,
+      0.22,
+      0.075
+    ],
+    "HornRim": [
+      "ffda75",
+      1,
+      0.24,
+      1.27
+    ],
+    "HornInk": [
+      "250e16",
+      0,
+      0.22,
+      0.075
+    ],
+    "Ripple": [
+      "ffe6a1",
+      0,
+      0.32,
+      3
+    ]
+  },
+  "levels": [
+    "/Game/Maps/L_Astral"
+  ],
+  "last_good_build": {
+    "version": "Shipping",
+    "path": "Windows/Astral.exe",
+    "inventory": "Review/hashes.json"
+  },
+  "presets": [
+    {
+      "key": "One",
+      "location": [
+        -2900,
+        130.0,
+        2630.0
+      ],
+      "rotation": [
+        -23,
+        -1.8,
+        0
+      ],
+      "fov_deg": 106.2602047
+    },
+    {
+      "key": "Two",
+      "location": [
+        9115.0,
+        -1450.0,
+        1010.0
+      ],
+      "rotation": [
+        -11.9,
+        105.5,
+        0
+      ],
+      "fov_deg": 106.2602047
+    },
+    {
+      "key": "Three",
+      "location": [
+        9776.0,
+        9942.0,
+        1277.0
+      ],
+      "rotation": [
+        21.3,
+        8.25,
+        0
+      ],
+      "fov_deg": 106.2602047
+    },
+    {
+      "key": "Four",
+      "location": [
+        -1900,
+        -2800,
+        800
+      ],
+      "rotation": [
+        6.009005957494525,
+        0.0,
+        0
+      ],
+      "fov_deg": 106.2602047
+    },
+    {
+      "key": "Five",
+      "location": [
+        2000,
+        -2700,
+        1000
+      ],
+      "rotation": [
+        2.8588398426259967,
+        -177.13759477388825,
+        0
+      ],
+      "fov_deg": 106.2602047
+    },
+    {
+      "key": "Six",
+      "location": [
+        -600,
+        -3300,
+        200
+      ],
+      "rotation": [
+        -5.194428907734806,
+        90.0,
+        0
+      ],
+      "fov_deg": 106.2602047
+    },
+    {
+      "key": "Seven",
+      "location": [
+        800,
+        3100,
+        600
+      ],
+      "rotation": [
+        -11.095803283136393,
+        48.179830119864235,
+        0
+      ],
+      "fov_deg": 106.2602047
+    },
+    {
+      "key": "Eight",
+      "location": [
+        1300,
+        3400,
+        -500
+      ],
+      "rotation": [
+        54.735610317245346,
+        135.0,
+        0
+      ],
+      "fov_deg": 106.2602047
+    },
+    {
+      "key": "Nine",
+      "location": [
+        8400,
+        -1700,
+        940.0
+      ],
+      "rotation": [
+        -14.914999836040156,
+        117.82434392508122,
+        0
+      ],
+      "fov_deg": 106.2602047
+    },
+    {
+      "key": "Zero",
+      "location": [
+        7100,
+        -700,
+        -200
+      ],
+      "rotation": [
+        43.97938012240382,
+        -16.422962988091435,
+        0
+      ],
+      "fov_deg": 106.2602047
+    },
+    {
+      "key": "F1",
+      "location": [
+        14938.58,
+        6600.7,
+        2400
+      ],
+      "rotation": [
+        -1.0279578445951172,
+        112.70669140060286,
+        0
+      ],
+      "fov_deg": 106.2602047
+    },
+    {
+      "key": "F2",
+      "location": [
+        17705.95,
+        14815.42,
+        2500
+      ],
+      "rotation": [
+        -3.3664606634298004,
+        -148.0,
+        0
+      ],
+      "fov_deg": 106.2602047
+    },
+    {
+      "key": "F3",
+      "location": [
+        13253.56,
+        10618.25,
+        8200
+      ],
+      "rotation": [
+        -79.69515353123397,
+        122.00000000000001,
+        0
+      ],
+      "fov_deg": 106.2602047
+    },
+    {
+      "key": "F4",
+      "location": [
+        10868.57,
+        10660.87,
+        1525.0
+      ],
+      "rotation": [
+        -3.4698188558900696,
+        46.03624346792662,
+        0
+      ],
+      "fov_deg": 106.2602047
+    },
+    {
+      "key": "F5",
+      "location": [
+        11854.41,
+        11158.98,
+        1800
+      ],
+      "rotation": [
+        14.036243467926484,
+        32.00000000000002,
+        0
+      ],
+      "fov_deg": 106.2602047
+    },
+    {
+      "key": "F6",
+      "location": [
+        12956.88,
+        11847.87,
+        1800
+      ],
+      "rotation": [
+        86.63353933657024,
+        -148.0,
+        0
+      ],
+      "fov_deg": 106.2602047
+    },
+    {
+      "key": "F7",
+      "location": [
+        12532.85,
+        11582.91,
+        2200
+      ],
+      "rotation": [
+        0.0,
+        31.999999999999968,
+        0
+      ],
+      "fov_deg": 106.2602047
+    },
+    {
+      "key": "F8",
+      "location": [
+        12024.02,
+        11264.96,
+        2000
+      ],
+      "rotation": [
+        -17.818888914522777,
+        -147.99999999999997,
+        0
+      ],
+      "fov_deg": 106.2602047
+    }
+  ],
+  "length_m": 395.74816181725924,
+  "path_m": [
+    [
+      0,
+      -28,
+      0
+    ],
+    [
+      0,
+      -10,
+      0
+    ],
+    [
+      2,
+      19,
+      0.3
+    ],
+    [
+      9,
+      45,
+      1
+    ],
+    [
+      22,
+      60,
+      2
+    ],
+    [
+      38,
+      53,
+      3
+    ],
+    [
+      46,
+      32,
+      4
+    ],
+    [
+      49,
+      0,
+      5
+    ],
+    [
+      54,
+      -28,
+      5.5
+    ],
+    [
+      65,
+      -48,
+      6
+    ],
+    [
+      82,
+      -49,
+      6.6
+    ],
+    [
+      92,
+      -31,
+      7
+    ],
+    [
+      90,
+      -8,
+      7.2
+    ],
+    [
+      84,
+      17,
+      7.6
+    ],
+    [
+      88,
+      42,
+      8
+    ],
+    [
+      86,
+      77,
+      9
+    ],
+    [
+      100.73513426918433,
+      100.46145324380231,
+      10
+    ]
+  ],
+  "tiers": [
+    "Hero: Clef, Staff, Temple, Instruments, Gardens",
+    "Secondary: Balustrade, Flora, Lamps",
+    "Background: Galaxy, dust"
+  ],
+  "art_source": "Source/Blender/Symphony.blend",
+  "level": "/Game/Maps/L_Astral",
+  "gameplay": [
+    "/Game/Flight/AstralModeFinal.AstralModeFinal_C",
+    "/Game/Flight/GuideFinal.GuideFinal_C",
+    "/Game/Flight/FlyFinal.FlyFinal_C"
+  ],
+  "sources": {
+    "reference": "Review/ref1..3.png (private, reference only)",
+    "original": "model.py / detail.py / palace.py / coda.py / filigree.py / cosmos.py / shade.py / palette.py",
+    "controls": "bp.py with project skill Blueprint helper",
+    "font": "Windows Microsoft YaHei rasterized guide (no font bundled)"
+  },
+  "camera_model": "13.5mm 36mm sensor horizontal; 16:9 HFOV 106.26, UE nominal 90 at 4:3, EV min=max 0 bias -0.26",
+  "collision": "free flight, mesh collision disabled"
+}
