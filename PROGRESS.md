@@ -25,3 +25,7 @@ Mode A。仅 Windows。工作目录内的私有原图仅供校对。使用自制
 ## 后续编辑
 
 使用 [使用说明](README.md) 中的源文件与重建入口。对照 [资产清单](ASSET_MANIFEST.json) 定位实际使用的资源，避免混入早期灰盒。不要用旧临时包覆盖 Windows。已有工程中保留了各制作阶段的资产，未全面清理未引用资源。可复测的限制包括近景植物与乐器的简化、极区星空拉伸、无碰撞穿模、虚拟阴影负载及其他设备独立断网运行。
+
+## 2026-12-18 深度优化
+
+[优化报告](Review/Opt/优化报告.md)记录了采样验证、Blender 重建、UE5 回读、ZIP 发布与失败恢复。42 组正式网格与原始源文件一致，25 个运行文件哈希不变。复测未证明关闭阴影批处理有稳定收益，保留原画质和正式 Windows 包。OptFinalShip、OptBaseShip、OptNewModel2 和 tmp/OptZip 仅供验证。场景独立 Git 检查点为 opt-baseline、opt-profiles、opt-rebuild、opt-delivery。
