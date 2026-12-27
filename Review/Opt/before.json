@@ -1,5 +1,5 @@
 {
-  "delivery_dir": "C:\\Users\\尹思源\\UE5 real-time running 3D scene\\scenes\\celestial-symphony",
+  "delivery_dir": ".",
   "passed": true,
   "scope": "file checks only, runtime and source reopen require separate tests",
   "runtime_sha256": {
@@ -30,13 +30,13 @@
     "Windows/NOTICES.txt": "ba49ae5586f817b36a2772269f71f899cb1f54b5f2720fad951319edd5e140b8"
   },
   "windows_package_mb": 760.16,
-  "primary_exe": "C:\\Users\\尹思源\\UE5 real-time running 3D scene\\scenes\\celestial-symphony\\Windows\\Astral.exe",
+  "primary_exe": "Windows/Astral.exe",
   "primary_exe_sha256": "165641c11bb99e74310b8f2ed49b548b16993b366136fb5e5293c483b313c99a",
   "checks": [
     {
       "check": "windows_exe_present",
       "ok": true,
-      "detail": "C:\\Users\\尹思源\\UE5 real-time running 3D scene\\scenes\\celestial-symphony\\Windows\\Astral.exe"
+      "detail": "Windows/Astral.exe"
     },
     {
       "check": "game_binary",
@@ -51,7 +51,7 @@
     {
       "check": "runtime_engine_deps_present",
       "ok": true,
-      "detail": "C:\\Users\\尹思源\\UE5 real-time running 3D scene\\scenes\\celestial-symphony\\Windows\\Engine"
+      "detail": "Windows/Engine"
     },
     {
       "check": "runtime_hashes_match",
@@ -61,7 +61,7 @@
     {
       "check": "unreal_source_project",
       "ok": true,
-      "detail": "C:\\Users\\尹思源\\UE5 real-time running 3D scene\\scenes\\celestial-symphony\\Source\\Unreal\\Astral.uproject"
+      "detail": "Source/Unreal/Astral.uproject"
     },
     {
       "check": "blender_source_files",
@@ -71,12 +71,12 @@
     {
       "check": "asset_manifest",
       "ok": true,
-      "detail": "C:\\Users\\尹思源\\UE5 real-time running 3D scene\\scenes\\celestial-symphony\\ASSET_MANIFEST.json"
+      "detail": "ASSET_MANIFEST.json"
     },
     {
       "check": "progress_checkpoint",
       "ok": true,
-      "detail": "C:\\Users\\尹思源\\UE5 real-time running 3D scene\\scenes\\celestial-symphony\\PROGRESS.md"
+      "detail": "PROGRESS.md"
     },
     {
       "check": "review_screenshots",
@@ -86,7 +86,7 @@
     {
       "check": "readme_present",
       "ok": true,
-      "detail": "C:\\Users\\尹思源\\UE5 real-time running 3D scene\\scenes\\celestial-symphony\\README.md"
+      "detail": "README.md"
     }
   ]
 }
